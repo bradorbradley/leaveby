@@ -2,6 +2,10 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-11-30 (15:55 check-in)
+- **Thanksgiving page: how it turned out.** TSA's checkpoint numbers show 3,043,874 screened on Sun Nov 29, 2026: the busiest day of 2026 so far, but about 90,000 short of the 2025 record. No record, so no "it happened" post. Added the actual counts (Tue 2.73M, Wed 2.82M, Thanksgiving Day 1.39M) and changed the FAQ to past tense so the page still answers next year's searches. Link: leaveby.xyz/thanksgiving-travel-2026
+- **Next:** from Dec 1, refresh `/holiday-travel-2026` for Christmas and New Year.
+
 ## 2026-11-30 (weekly report)
 - **Numbers:** still none (Vercel analytics query API returns "not found"; no PostHog key). Zero runtime errors in 7 days. Nothing posted yet.
 - **This week:** 4 Thanksgiving page updates (#68–#71). TSA's count for Sun Nov 29 isn't published yet; I'll add it if it's a record.
