@@ -2,6 +2,10 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-11-30 (18:55 check-in)
+- **Christmas press pitch ready.** Rewrote `marketing/outreach/press-pitch.md` for the Christmas cycle (send Dec 1–11): Christmas Day was last season's quietest day (2.07M), the Sunday after the busiest (2.92M, which is Dec 27 this year), and Thanksgiving 2026 peaked at 3,043,874, about 90,000 short of the record. Added that Thanksgiving line to `/holiday-travel-2026` so every figure in the pitch is on a page. Link: leaveby.xyz/holiday-travel-2026
+- **Next:** add AAA's and TSA's Christmas forecasts to the holiday page the day they publish.
+
 ## 2026-11-30 (15:55 check-in)
 - **Thanksgiving page: how it turned out.** TSA's checkpoint numbers show 3,043,874 screened on Sun Nov 29, 2026: the busiest day of 2026 so far, but about 90,000 short of the 2025 record. No record, so no "it happened" post. Added the actual counts (Tue 2.73M, Wed 2.82M, Thanksgiving Day 1.39M) and changed the FAQ to past tense so the page still answers next year's searches. Link: leaveby.xyz/thanksgiving-travel-2026
 - **Next:** from Dec 1, refresh `/holiday-travel-2026` for Christmas and New Year.

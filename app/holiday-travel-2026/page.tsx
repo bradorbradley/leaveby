@@ -92,7 +92,7 @@ export default function Holidays2026() {
           ))}
         </ul>
         <p>
-          Even the busiest holiday day stayed below TSA&apos;s all-time record of about 3.13 million, set on the Sunday after Thanksgiving 2025. Holiday travel is spread over two weeks, so each day is a little less
+          Even the busiest holiday day stayed below TSA&apos;s all-time record of about 3.13 million, set on the Sunday after Thanksgiving 2025. This Thanksgiving&apos;s peak, 3,043,874 on Sunday, Nov 29, 2026, came in about 90,000 short of it (<Link href="/thanksgiving-travel-2026">Thanksgiving 2026</Link>). Holiday travel is spread over two weeks, so each day is a little less
           extreme, but the peaks are still close to 3 million.
         </p>
         <p className="text-[13px] text-ink-3">
@@ -171,7 +171,7 @@ export default function Holidays2026() {
           <Link href="/airport-theory">Airport theory</Link>
         </p>
       </GuideSection>
-      <p className="mt-6 text-[12.5px] text-ink-3">Checked October 25, 2026.</p>
+      <p className="mt-6 text-[12.5px] text-ink-3">Checked November 30, 2026.</p>
     </GuideShell>
   );
 }
