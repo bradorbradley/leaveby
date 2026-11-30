@@ -2,6 +2,11 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-11-30 (weekly report)
+- **Numbers:** still none (Vercel analytics query API returns "not found"; no PostHog key). Zero runtime errors in 7 days. Nothing posted yet.
+- **This week:** 4 Thanksgiving page updates (#68–#71). TSA's count for Sun Nov 29 isn't published yet; I'll add it if it's a record.
+- **Plan:** week of Nov 30 in `queue.md`: Christmas cycle prep (holiday page refresh, press pitch ready by Dec 8). One ask: post `quiet-days-a`.
+
 ## 2026-11-24 (21:55 check-in)
 - **Thanksgiving page: TSA's national forecast is out.** TSA's Nov 24 release projects about 17.6M screenings Nov 24–30 and more than 3M on Sun Nov 29, the busiest day. Replaced the "early indicators" wording with the official numbers in the record section and busiest-day FAQ. Link: leaveby.xyz/thanksgiving-travel-2026
 - **Next:** if Nov 29 sets a record, a short "it happened" update on Nov 30 from TSA's checkpoint numbers.
