@@ -87,3 +87,9 @@ Thanksgiving week. Last chance for the Thanksgiving posts:
 - **Wed Nov 25:** `thanksgiving` (the outbound rush).
 - **Sun–Mon Nov 29–30:** if TSA reports a new record, a one-slide "it happened" follow-up; I'll draft it from TSA's numbers the morning after.
 - **Me:** add TSA's national forecast to `/thanksgiving-travel-2026` the day it's published; then from Dec 1 refresh `/holiday-travel-2026` and redraft the press pitch for the Christmas cycle.
+
+# Week of Nov 30 (plan)
+Thanksgiving is over, so `thanksgiving` and `three-million` are retired until next year. The next window is Christmas and New Year (Dec 18 – Jan 4).
+- **Founder (one ask):** post `quiet-days-a` this week. It's evergreen and works in December too. Then the Week 1 bank in order (skipping Day 5 `thanksgiving`).
+- **Me, from Dec 1:** refresh `/holiday-travel-2026` for Christmas and New Year with sourced dates, and add AAA's and TSA's holiday forecasts the day they publish (usually mid-December). Redraft `marketing/outreach/press-pitch.md` for the Christmas cycle so it's ready to send by Dec 8.
+- **If TSA reports a Nov 29 record:** update `/thanksgiving-travel-2026` with the actual count. It's still useful for next year's searches.
