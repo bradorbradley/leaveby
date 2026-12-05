@@ -89,7 +89,7 @@ export default function Thanksgiving2026() {
           more than 17.8 million screenings over that Thanksgiving period. For 2026, TSA projects <strong>about 17.6 million screenings</strong> from Tuesday, Nov 24 through Monday, Nov 30, and <strong>more than 3 million</strong> on Sunday, Nov 29, the busiest day of the period. AAA expected slightly fewer flyers than last year (below).
         </p>
         <p>
-          <strong>How it turned out:</strong> TSA screened <strong>3,043,874 people</strong> on Sunday, Nov 29, 2026, the busiest day of 2026 so far and the first day over 3 million since last Thanksgiving, but about 90,000 short of the 2025 record. Tuesday, Nov 24 saw 2,727,681, Wednesday, Nov 25 saw 2,818,714, and Thanksgiving Day itself was the quietest at 1,394,436.
+          <strong>How it turned out:</strong> TSA screened <strong>3,043,874 people</strong> on Sunday, Nov 29, 2026, the busiest day of 2026 so far and the first day over 3 million since last Thanksgiving, but about 90,000 short of the 2025 record. Tuesday, Nov 24 saw 2,727,681, Wednesday, Nov 25 saw 2,818,714, and Thanksgiving Day itself was the quietest at 1,394,436. Over the whole period, Tuesday, Nov 24 to Monday, Nov 30, TSA says it screened about 17.8 million people, above its 17.6 million forecast, and called Sunday the fifth-busiest day in its history.
         </p>
         <p className="text-[13px] text-ink-3">
           Sources:{" "}
@@ -98,7 +98,8 @@ export default function Thanksgiving2026() {
           <a href="https://thepointsguy.com/news/thanksgiving-travel-2025-sets-records/" target="_blank" rel="noreferrer">The Points Guy</a>,{" "}
           <a href="https://www.tsa.gov/travel/passenger-volumes/2025" target="_blank" rel="noreferrer">TSA checkpoint numbers</a>,{" "}
           <a href="https://www.tsa.gov/news/press/releases/2026/11/24/tsa-ready-for-thanksgiving-passenger-volumes-urges-travelers-plan" target="_blank" rel="noreferrer">TSA, Nov 24, 2026</a>,{" "}
-          <a href="https://www.tsa.gov/travel/passenger-volumes" target="_blank" rel="noreferrer">TSA checkpoint numbers, 2026</a>.
+          <a href="https://www.tsa.gov/travel/passenger-volumes" target="_blank" rel="noreferrer">TSA checkpoint numbers, 2026</a>,{" "}
+          <a href="https://www.tsa.gov/news/press/releases/2026/11/30/tsa-continues-screen-historic-numbers-travelers-under-president" target="_blank" rel="noreferrer">TSA, Nov 30, 2026</a>.
         </p>
       </GuideSection>
 
@@ -215,7 +216,7 @@ export default function Thanksgiving2026() {
           </p>
         </GuideSection>
       ) : null}
-      <p className="mt-6 text-[12.5px] text-ink-3">Checked November 30, 2026.</p>
+      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 5, 2026.</p>
     </GuideShell>
   );
 }
