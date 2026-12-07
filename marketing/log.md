@@ -2,6 +2,11 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-12-07 (weekly report)
+- **Numbers:** still none (Vercel analytics query API returns "not found"; no PostHog key). Zero runtime errors in 7 days. Nothing posted, pitch not sent yet.
+- **This week:** #73 (Nov 29 count), #74 (Christmas pitch + holiday page line), #75 (TSA's 17.8M week total). No Christmas forecasts published yet.
+- **Plan:** week of Dec 7 in `queue.md`. One ask: send the pitch to 3–5 outlets by Fri Dec 11.
+
 ## 2026-12-05 (15:55 check-in)
 - **Thanksgiving page: TSA's final total.** TSA's Nov 30 release says it screened about 17.8M people Nov 24–30, above its 17.6M forecast, and called Sun Nov 29 the fifth-busiest day in its history. Added to "How it turned out", with the source. Christmas forecasts from AAA, TSA and A4A still aren't out. Link: leaveby.xyz/thanksgiving-travel-2026
 

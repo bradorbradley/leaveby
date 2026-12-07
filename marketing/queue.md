@@ -93,3 +93,9 @@ Thanksgiving is over, so `thanksgiving` and `three-million` are retired until ne
 - **Founder (one ask):** post `quiet-days-a` this week. It's evergreen and works in December too. Then the Week 1 bank in order (skipping Day 5 `thanksgiving`).
 - **Me, from Dec 1:** refresh `/holiday-travel-2026` for Christmas and New Year with sourced dates, and add AAA's and TSA's holiday forecasts the day they publish (usually mid-December). Redraft `marketing/outreach/press-pitch.md` for the Christmas cycle so it's ready to send by Dec 8.
 - **If TSA reports a Nov 29 record:** update `/thanksgiving-travel-2026` with the actual count. It's still useful for next year's searches.
+
+# Week of Dec 7 (plan)
+Last week to pitch press before Christmas stories run (school breaks start Fri Dec 18).
+- **Founder (one ask):** send `marketing/outreach/press-pitch.md` to 3–5 outlets from `outlets.md` by Fri Dec 11. If there's time, post `quiet-days-a`.
+- **Me:** search daily for AAA's, A4A's and TSA's Christmas forecasts. The day one lands, add it to `/holiday-travel-2026` with the source, submit to IndexNow, and add one line to the pitch.
+- **Dec 14 report:** if no pitch went out, retire the Christmas pitch and plan the New Year return (Sun Jan 3) instead.
