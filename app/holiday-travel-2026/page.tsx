@@ -23,7 +23,7 @@ const TSA_2026 = "https://www.tsa.gov/travel/passenger-volumes";
 const FAQ = [
   {
     q: "What is the busiest day to fly over Christmas 2026?",
-    a: "No 2026 forecast is out yet. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
+    a: "TSA hasn't published its 2026 forecast yet. AAA expects the weekends after Christmas and New Year's Day, both Fridays, to be extra hectic at airports and on the roads. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
   },
   {
     q: "Is Christmas Day a good day to fly?",
@@ -75,7 +75,7 @@ export default function Holidays2026() {
           <li><strong>Sun Jan 3:</strong> the final return rush before work and school restart.</li>
         </ul>
         <p className="mt-3 text-[13px] text-ink-3">
-          These dates map last season&apos;s pattern onto the 2026 calendar. They aren&apos;t a forecast; TSA and AAA usually publish theirs in mid-December, and we&apos;ll update this page when they do.
+          These dates map last season&apos;s pattern onto the 2026 calendar. They aren&apos;t a forecast. AAA published its forecast on Dec 9 (below); TSA usually publishes in mid to late December, and we&apos;ll update this page when it does.
         </p>
       </section>
 
@@ -106,11 +106,16 @@ export default function Holidays2026() {
 
       <GuideSection title="The drive is part of it">
         <p>
-          AAA counted 122.4 million Americans traveling at least 50 miles from Dec 20, 2025 to Jan 1, 2026, including a record 8.03 million flying and 109.5 million driving. INRIX, which forecasts traffic for AAA,
-          flagged the worst times on the road as the afternoons of Dec 20–23 and late morning to evening on Dec 26–28. Christmas Eve, Christmas Day, New Year&apos;s Eve and New Year&apos;s Day were expected to be light.
+          AAA expects <strong>121.46 million Americans</strong> to travel at least 50 miles from home from Wednesday, Dec 23, 2026 to Sunday, Jan 3, 2027, just below last year&apos;s record of 121.52 million.
+          That includes 108.4 million on the road and 7.94 million on domestic flights, down from 8.1 million last year. With Christmas and New Year&apos;s Day both on a Friday, AAA expects those two weekends
+          to be &ldquo;extra hectic at the airports and on the roads.&rdquo;
+        </p>
+        <p>
+          INRIX, which forecasts traffic for AAA, expects Wednesday, Dec 23 to be one of the busiest days, with the worst traffic from 11 AM to 8 PM. On Sunday, Jan 3 the worst is 2 PM to 8 PM. Christmas Day and
+          New Year&apos;s Day should see little extra traffic. If your drive to the airport falls in one of those windows, build the extra time into your leave time.
         </p>
         <p className="text-[13px] text-ink-3">
-          Source: <a href="https://newsroom.aaa.com/2025/12/aaa-year-end-holiday-travel-forecast/" target="_blank" rel="noreferrer">AAA year-end holiday forecast</a>.
+          Source: <a href="https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/" target="_blank" rel="noreferrer">AAA year-end holiday forecast, Dec 9, 2026</a>.
         </p>
       </GuideSection>
 
@@ -171,7 +176,7 @@ export default function Holidays2026() {
           <Link href="/airport-theory">Airport theory</Link>
         </p>
       </GuideSection>
-      <p className="mt-6 text-[12.5px] text-ink-3">Checked November 30, 2026.</p>
+      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 9, 2026.</p>
     </GuideShell>
   );
 }

@@ -2,6 +2,11 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-12-09 (12:55 check-in)
+- **AAA's Christmas forecast is out (Dec 9):** 121.46M travelers Dec 23 – Jan 3, just under last year's record of 121.52M; 7.94M flying (8.1M last year); 108.4M driving. INRIX expects Wed Dec 23 to be among the busiest days (worst 11 AM – 8 PM) and Sun Jan 3 to be worst 2 – 8 PM. Added to `/holiday-travel-2026` (drive section, FAQ, dates note) and one line plus a facts row in the press pitch. TSA and Airlines for America haven't published yet. Link: leaveby.xyz/holiday-travel-2026
+- **Firewall:** the Vercel challenge (`x-vercel-mitigated: challenge`) was back at 09:55 UTC for scripted requests; a real browser passed. Cleared by 12:55. Second morning in a row; founder asked to check Attack Challenge Mode.
+- **Next:** TSA and A4A forecasts; founder sends the pitch by Fri Dec 11.
+
 ## 2026-12-07 (weekly report)
 - **Numbers:** still none (Vercel analytics query API returns "not found"; no PostHog key). Zero runtime errors in 7 days. Nothing posted, pitch not sent yet.
 - **This week:** #73 (Nov 29 count), #74 (Christmas pitch + holiday page line), #75 (TSA's 17.8M week total). No Christmas forecasts published yet.
