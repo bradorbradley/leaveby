@@ -99,3 +99,9 @@ Last week to pitch press before Christmas stories run (school breaks start Fri D
 - **Founder (one ask):** send `marketing/outreach/press-pitch.md` to 3–5 outlets from `outlets.md` by Fri Dec 11. If there's time, post `quiet-days-a`.
 - **Me:** search daily for AAA's, A4A's and TSA's Christmas forecasts. The day one lands, add it to `/holiday-travel-2026` with the source, submit to IndexNow, and add one line to the pitch.
 - **Dec 14 report:** if no pitch went out, retire the Christmas pitch and plan the New Year return (Sun Jan 3) instead.
+
+# Week of Dec 14 (plan)
+The Christmas pitch is retired (unsent; window closed Dec 11). This week is about one post before the outbound rush starts Fri Dec 18.
+- **Founder (one ask):** post `christmas-week-a` (`marketing/posts/holidays.json`, 8 slides) on TikTok or Instagram by Thu Dec 17. Post `-b` (the "Sunday Dec 27" hook) 2–3 days later if there's time. Render with `JPEG=1 node marketing/render.mjs marketing/posts/holidays.json christmas-week-a`.
+- **Me:** search daily for TSA's and A4A's holiday forecasts (TSA's came out Dec 22 last year). When one lands, add it to `/holiday-travel-2026` with the source and submit to IndexNow.
+- **Me, Dec 21 report:** if nothing was posted, plan the New Year return (Sun Jan 3) as a page update only, using TSA's Jan 2026 numbers once checked against the TSA table.
