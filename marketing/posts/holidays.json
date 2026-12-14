@@ -1,0 +1,78 @@
+{
+  "week": "Christmas and New Year 2026",
+  "notes": "Post Dec 15-22, before the outbound rush (Fri Dec 18 - Wed Dec 23). Hook b can follow 2-3 days later. Every number is on leaveby.xyz/holiday-travel-2026 with its source.",
+  "concepts": [
+    {
+      "id": "christmas-week",
+      "caption": "Last Christmas, Dec 25 was the quietest day at TSA checkpoints (2,066,118 people) and the Sunday after was the busiest (2,924,593). This year that Sunday is Dec 27. AAA expects 121.46M Americans to travel Dec 23 \u2013 Jan 3. Quiet airport or busy one, the bag and gate cutoffs don't move. Sources: TSA, AAA. Details: leaveby.xyz/holiday-travel-2026",
+      "hashtags": ["christmastravel", "holidaytravel", "airporttips", "tsa", "traveltok"],
+      "hooks": [
+        {
+          "id": "a",
+          "slide": {
+            "type": "text",
+            "kicker": "From TSA's numbers last Christmas",
+            "title": "The quietest day to fly was *Christmas Day.*",
+            "sticker": "wow.webp"
+          }
+        },
+        {
+          "id": "b",
+          "slide": {
+            "type": "text",
+            "kicker": "Flying home after Christmas?",
+            "title": "Sunday *Dec 27* is the one to plan for.",
+            "sticker": "thumb.webp"
+          }
+        }
+      ],
+      "slides": [
+        {
+          "type": "text",
+          "kicker": "TSA screenings, 2025",
+          "title": "Dec 25 *2.07M*\nDec 28 *2.92M*",
+          "sub": "Christmas Day was the quietest. The Sunday after was the busiest.",
+          "size": 112
+        },
+        {
+          "type": "photo",
+          "image": "s07_calm_night.webp",
+          "at": "bottom",
+          "kicker": "On this year's calendar",
+          "title": "Sunday *Dec 27*",
+          "sub": "And Sunday, Jan 3, the last day before work and school restart."
+        },
+        {
+          "type": "text",
+          "kicker": "AAA's 2026 forecast",
+          "title": "*121.46M* people on the move",
+          "sub": "Dec 23 \u2013 Jan 3. 7.94M of them flying."
+        },
+        {
+          "type": "photo",
+          "image": "s03_traffic.webp",
+          "at": "bottom",
+          "kicker": "The drive counts too",
+          "title": "Wed *Dec 23*",
+          "sub": "Worst traffic 11 AM\u20138 PM (INRIX). Sun Jan 3: 2\u20138 PM."
+        },
+        {
+          "type": "text",
+          "kicker": "One catch",
+          "title": "A quiet airport doesn't *move the cutoffs.*",
+          "sub": "Bags still close 45–60 min before. The gate still closes 10–15 min before."
+        },
+        {
+          "type": "text",
+          "kicker": "Sources",
+          "title": "TSA checkpoint numbers and *AAA*",
+          "note": "tsa.gov/travel/passenger-volumes/2025 · newsroom.aaa.com, Dec 9, 2026 · leaveby.xyz/holiday-travel-2026"
+        },
+        {
+          "type": "cta",
+          "title": "Busy day or quiet, know *when to leave.*"
+        }
+      ]
+    }
+  ]
+}
