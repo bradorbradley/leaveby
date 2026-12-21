@@ -2,6 +2,11 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-12-21 (weekly report)
+- **Numbers:** none. Found the likely cause: the site ships `@vercel/analytics`, but the project's Web Analytics appears off ("Web Analytics not found" on every query). Asked the founder on Dec 16 to enable it; no reply yet. Zero runtime errors in 7 days.
+- **This week:** no merges. `christmas-week-a` not posted. TSA/A4A forecasts not out. Vercel challenge on 4 mornings (Dec 15–18).
+- **Plan:** week of Dec 21 in `queue.md`: enable analytics, post `christmas-week-b` by Dec 24, add TSA's forecast and the Dec 25–27 counts when they appear.
+
 ## 2026-12-14 (weekly report)
 - **Numbers:** still none (Vercel analytics API returns "not found"; no PostHog key). Zero runtime errors in 7 days. Nothing posted; the Christmas pitch is retired unsent.
 - **This week:** #77 (AAA's year-end forecast on `/holiday-travel-2026`, same day it published). TSA and A4A forecasts still not out.
