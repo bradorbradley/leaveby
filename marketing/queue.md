@@ -105,3 +105,9 @@ The Christmas pitch is retired (unsent; window closed Dec 11). This week is abou
 - **Founder (one ask):** post `christmas-week-a` (`marketing/posts/holidays.json`, 8 slides) on TikTok or Instagram by Thu Dec 17. Post `-b` (the "Sunday Dec 27" hook) 2–3 days later if there's time. Render with `JPEG=1 node marketing/render.mjs marketing/posts/holidays.json christmas-week-a`.
 - **Me:** search daily for TSA's and A4A's holiday forecasts (TSA's came out Dec 22 last year). When one lands, add it to `/holiday-travel-2026` with the source and submit to IndexNow.
 - **Me, Dec 21 report:** if nothing was posted, plan the New Year return (Sun Jan 3) as a page update only, using TSA's Jan 2026 numbers once checked against the TSA table.
+
+# Week of Dec 21 (plan)
+Christmas is Fri Dec 25; the busiest flying day should be Sun Dec 27, and Sun Jan 3 is the return.
+- **Founder (two asks):** (1) say "yes, enable analytics" or click Enable in Vercel → leaveby → Analytics; (2) post `christmas-week-b` ("Sunday Dec 27 is the one to plan for") by Thu Dec 24. `-a` is fine too if you prefer it.
+- **Me:** when TSA's holiday forecast lands (expected around Dec 22), add it to `/holiday-travel-2026` with the source and submit to IndexNow.
+- **Me, Dec 28:** read TSA's Dec 25–27 counts from the TSA table and add "how it turned out" to `/holiday-travel-2026`, as we did for Thanksgiving.
