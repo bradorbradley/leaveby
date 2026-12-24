@@ -23,7 +23,7 @@ const TSA_2026 = "https://www.tsa.gov/travel/passenger-volumes";
 const FAQ = [
   {
     q: "What is the busiest day to fly over Christmas 2026?",
-    a: "TSA hasn't published its 2026 forecast yet. AAA expects the weekends after Christmas and New Year's Day, both Fridays, to be extra hectic at airports and on the roads. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
+    a: "TSA expects 7.35 million people at checkpoints Dec 22–24 and 7.72 million Dec 29–31, about 3% more than last year, and says this year's travel comes in multi-day surges rather than one peak day. AAA expects the weekends after Christmas and New Year's Day, both Fridays, to be extra hectic at airports and on the roads. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
   },
   {
     q: "Is Christmas Day a good day to fly?",
@@ -75,7 +75,7 @@ export default function Holidays2026() {
           <li><strong>Sun Jan 3:</strong> the final return rush before work and school restart.</li>
         </ul>
         <p className="mt-3 text-[13px] text-ink-3">
-          These dates map last season&apos;s pattern onto the 2026 calendar. They aren&apos;t a forecast. AAA published its forecast on Dec 9 (below); TSA usually publishes in mid to late December, and we&apos;ll update this page when it does.
+          These dates map last season&apos;s pattern onto the 2026 calendar. They aren&apos;t a forecast. TSA&apos;s own forecast, published Dec 23, expects 7.35 million people at checkpoints Dec 22–24 and 7.72 million Dec 29–31, up 3.08% and 3.48% on 2025, and names no single busiest day (<a href="https://www.tsa.gov/news/press/releases/2026/12/23/tsa-welcome-millions-travelers-through-christmas-and-new-years" target="_blank" rel="noreferrer">TSA</a>). AAA&apos;s forecast is below.
         </p>
       </section>
 
@@ -176,7 +176,7 @@ export default function Holidays2026() {
           <Link href="/airport-theory">Airport theory</Link>
         </p>
       </GuideSection>
-      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 9, 2026.</p>
+      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 24, 2026.</p>
     </GuideShell>
   );
 }
