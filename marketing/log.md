@@ -2,6 +2,10 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-12-28 (15:55 check-in)
+- **Holiday page: how Christmas went.** From TSA's table: 7,732,965 screened Dec 22–24 (about 5% above TSA's 7.35M forecast); busiest so far Sun Dec 27, 2,879,446 (about 45,000 below Dec 28, 2025); Christmas Day 1,978,631. New section with the daily counts on `/holiday-travel-2026`; FAQ updated. Link: leaveby.xyz/holiday-travel-2026
+- **Next:** Jan 4–5, add Dec 29–31 against TSA's 7.72M forecast and the Jan 3 return.
+
 ## 2026-12-28 (weekly report)
 - **Numbers:** none (Web Analytics not enabled; observability metrics 403). Zero runtime errors in 7 days. No posts.
 - **This week:** #80 (TSA holiday forecast on `/holiday-travel-2026`). Vercel challenge seen Dec 25 and 28 mornings, cleared by midday.
