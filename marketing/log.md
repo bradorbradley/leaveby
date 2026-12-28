@@ -2,6 +2,11 @@
 
 Newest first. Every ~3 hours a scheduled check-in picks the next most useful step, ships it, and adds an entry here.
 
+## 2026-12-28 (weekly report)
+- **Numbers:** none (Web Analytics not enabled; observability metrics 403). Zero runtime errors in 7 days. No posts.
+- **This week:** #80 (TSA holiday forecast on `/holiday-travel-2026`). Vercel challenge seen Dec 25 and 28 mornings, cleared by midday.
+- **Plan:** week of Dec 28 in `queue.md`: enable analytics; add TSA's Dec 25–27 counts today and the New Year counts Jan 4–5.
+
 ## 2026-12-24 (12:55 check-in)
 - **TSA's holiday forecast is out (Dec 23):** 7.35M at checkpoints Dec 22–24 (+3.08% on 2025) and 7.72M Dec 29–31 (+3.48%); no single busiest day named, no season total. Added to `/holiday-travel-2026` (FAQ and dates note) with the source. Link: leaveby.xyz/holiday-travel-2026
 - Also tried Vercel's new observability metrics tool for raw request counts: 403 forbidden (likely a paid feature). Analytics still blocked on the founder enabling Web Analytics.
