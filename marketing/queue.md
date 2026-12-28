@@ -111,3 +111,9 @@ Christmas is Fri Dec 25; the busiest flying day should be Sun Dec 27, and Sun Ja
 - **Founder (two asks):** (1) say "yes, enable analytics" or click Enable in Vercel → leaveby → Analytics; (2) post `christmas-week-b` ("Sunday Dec 27 is the one to plan for") by Thu Dec 24. `-a` is fine too if you prefer it.
 - **Me:** when TSA's holiday forecast lands (expected around Dec 22), add it to `/holiday-travel-2026` with the source and submit to IndexNow.
 - **Me, Dec 28:** read TSA's Dec 25–27 counts from the TSA table and add "how it turned out" to `/holiday-travel-2026`, as we did for Thanksgiving.
+
+# Week of Dec 28 (plan)
+New Year's Day is Fri Jan 1; Sun Jan 3 is the return before work and school restart.
+- **Founder (one ask):** say "yes, enable analytics" or click Enable in Vercel → leaveby → Analytics. No new post pack this week: `christmas-week-a`/`-b` are still unposted, and another pack adds nothing until one goes out.
+- **Me, Dec 28:** add TSA's Dec 25–27 counts to `/holiday-travel-2026` ("how it turned out") from the TSA table.
+- **Me, Jan 4–5:** add the Dec 29–31 counts against TSA's 7.72M forecast, plus Jan 1–3, and roll the page into a 2027 recap.
