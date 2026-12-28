@@ -23,11 +23,11 @@ const TSA_2026 = "https://www.tsa.gov/travel/passenger-volumes";
 const FAQ = [
   {
     q: "What is the busiest day to fly over Christmas 2026?",
-    a: "TSA expects 7.35 million people at checkpoints Dec 22–24 and 7.72 million Dec 29–31, about 3% more than last year, and says this year's travel comes in multi-day surges rather than one peak day. AAA expects the weekends after Christmas and New Year's Day, both Fridays, to be extra hectic at airports and on the roads. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
+    a: "TSA expects 7.35 million people at checkpoints Dec 22–24 and 7.72 million Dec 29–31, about 3% more than last year, and says this year's travel comes in multi-day surges rather than one peak day. So far the busiest day has been Sunday, Dec 27, 2026, with 2,879,446 people screened. AAA expects the weekends after Christmas and New Year's Day, both Fridays, to be extra hectic at airports and on the roads. Last season the busiest day was Sunday, Dec 28, 2025, the Sunday after Christmas, when TSA screened 2,924,593 people. On the 2026 calendar that Sunday is Dec 27. Sunday, Jan 3, 2027, the last day before most people go back to work, is likely to be heavy too.",
   },
   {
     q: "Is Christmas Day a good day to fly?",
-    a: "It's usually the quietest. TSA screened 2,066,118 people on Christmas Day 2025, the fewest of the holiday period and about 860,000 fewer than the busiest day. Christmas Eve and New Year's Eve were also light. Airline cutoffs still apply, so a quiet airport doesn't mean you can arrive late.",
+    a: "It's usually the quietest. TSA screened 1,978,631 people on Christmas Day 2026 and 2,066,118 on Christmas Day 2025, the fewest of the holiday period and about 860,000 fewer than the busiest day. Christmas Eve and New Year's Eve were also light. Airline cutoffs still apply, so a quiet airport doesn't mean you can arrive late.",
   },
   {
     q: "How early should I get to the airport over the holidays?",
@@ -78,6 +78,28 @@ export default function Holidays2026() {
           These dates map last season&apos;s pattern onto the 2026 calendar. They aren&apos;t a forecast. TSA&apos;s own forecast, published Dec 23, expects 7.35 million people at checkpoints Dec 22–24 and 7.72 million Dec 29–31, up 3.08% and 3.48% on 2025, and names no single busiest day (<a href="https://www.tsa.gov/news/press/releases/2026/12/23/tsa-welcome-millions-travelers-through-christmas-and-new-years" target="_blank" rel="noreferrer">TSA</a>). AAA&apos;s forecast is below.
         </p>
       </section>
+
+      <GuideSection title="How Christmas 2026 went">
+        <p>
+          TSA screened <strong>7,732,965 people Dec 22–24</strong>, about 5% more than its 7.35 million forecast. The busiest day so far was{" "}
+          <strong>Sunday, Dec 27: 2,879,446</strong>, the Sunday after Christmas again, though about 45,000 below the same Sunday last year (2,924,593 on Dec 28, 2025).
+          Christmas Day was the quietest at 1,978,631, and Christmas Eve was light too at 2,110,125.
+        </p>
+        <ul>
+          <li><strong>Tue Dec 22:</strong> 2,767,735</li>
+          <li><strong>Wed Dec 23:</strong> 2,855,105</li>
+          <li><strong>Thu Dec 24:</strong> 2,110,125</li>
+          <li><strong>Fri Dec 25:</strong> 1,978,631</li>
+          <li><strong>Sat Dec 26:</strong> 2,732,629</li>
+          <li><strong>Sun Dec 27:</strong> 2,879,446</li>
+        </ul>
+        <p>
+          Next up: TSA expects 7.72 million Dec 29–31, and Sunday, Jan 3 is the last big return day. We&apos;ll add those counts when TSA posts them.
+        </p>
+        <p className="text-[13px] text-ink-3">
+          Source: <a href={TSA_2026} target="_blank" rel="noreferrer">TSA checkpoint numbers</a> (checked Dec 28, 2026).
+        </p>
+      </GuideSection>
 
       <GuideSection title="What happened last season">
         <p>
@@ -176,7 +198,7 @@ export default function Holidays2026() {
           <Link href="/airport-theory">Airport theory</Link>
         </p>
       </GuideSection>
-      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 24, 2026.</p>
+      <p className="mt-6 text-[12.5px] text-ink-3">Checked December 28, 2026.</p>
     </GuideShell>
   );
 }
